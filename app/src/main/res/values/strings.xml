@@ -1,3 +1,57 @@
 <resources>
     <string name="app_name">View &amp; Resources</string>
+    <string name="contact_name">Ivan Petrov</string>
+    <string name="back">Назад</string>
+    <string name="attach_file">Прикрепить файл</string>
+    <string name="edit_contact">Изменить контакт</string>
+    <string name="profile">Profile</string>
+    <string name="open_contacts">Open contacts</string>
+    <string name="open_cart">Open cart</string>
+    <string name="show_sign_in">Show Sign In Dialog</string>
+    <string name="navigation_menu">Navigation menu</string>
+    <string name="sign_in">Login</string>
+    <string name="cancel">Cancel</string>
+    <string name="reset_password">Reset my password</string>
+    <string name="password">Password</string>
+    <string name="sample_login">ivanpetrov</string>
+    <string name="sample_password" translatable="false">demoPassword</string>
+    <string name="name">Name</string>
+    <string name="phone">Phone</string>
+    <string name="select_phone_type">Select</string>
+    <string name="address">Address</string>
+    <string name="city">City</string>
+    <string name="country">Country</string>
+    <string name="date">Date</string>
+    <string name="notes">Notes</string>
+    <string name="save">Save</string>
+    <string name="sample_phone">+1(234)567-8900</string>
+    <string name="sample_address">123, Lenin street, Apt.6</string>
+    <string name="sample_city">Tokyo</string>
+    <string name="sample_country">Australia</string>
+    <string name="sample_date">24.10.2025</string>
+    <string name="sample_notes">Loves burgers and french fries</string>
+    <string name="phone_mobile">Mobile</string>
+    <string name="phone_home">Home</string>
+    <string name="phone_work">Work</string>
+    <string name="cart">Cart</string>
+    <string name="clear_cart">Clear cart</string>
+    <string name="cart_item_title">List item</string>
+    <string name="cart_category">Category</string>
+    <string name="cart_description">Supporting line text lorem ipsum dolor sit amet, consectetur.</string>
+    <string name="cart_item_price">$35</string>
+    <string name="cart_subtotal">$140</string>
+    <string name="cart_shipping">$25</string>
+    <string name="cart_tax">$10.50</string>
+    <string name="cart_total">$175.50</string>
+    <string name="order_total_label">Order Total:</string>
+    <string name="subtotal_label">Subtotal:</string>
+    <string name="shipping_label">Shipping:</string>
+    <string name="tax_label">Tax:</string>
+    <string name="place_order">Place order</string>
+    <string name="cart_item_count">4 items in your cart</string>
+    <string-array name="phone_types">
+        <item>@string/phone_mobile</item>
+        <item>@string/phone_home</item>
+        <item>@string/phone_work</item>
+    </string-array>
 </resources>
