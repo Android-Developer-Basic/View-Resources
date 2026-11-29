@@ -1,9 +1,43 @@
 <resources>
-    <!-- Base application theme. -->
     <style name="Base.Theme.ViewResources" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorTertiary">@color/tertiary</item>
+        <item name="colorSurface">@color/screen_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/surface_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/surface_container_highest</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant</item>
+        <item name="colorOutline">@color/outline</item>
+        <item name="colorOutlineVariant">@color/outline_variant</item>
+        <item name="colorControlNormal">@color/on_surface_variant</item>
+        <item name="toolbarStyle">@style/Widget.ViewResources.Toolbar</item>
+        <item name="actionOverflowButtonStyle">@style/Widget.ViewResources.OverflowButton</item>
+        <item name="android:colorBackground">@color/screen_surface</item>
+        <item name="android:windowBackground">@color/screen_surface</item>
+        <item name="android:statusBarColor">@color/screen_surface</item>
+        <item name="android:navigationBarColor">@color/screen_surface</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.ViewResources.Dialog</item>
     </style>
 
-    <style name="Theme.ViewResources" parent="Base.Theme.ViewResources" />
+    <style name="Theme.ViewResources" parent="Base.Theme.ViewResources">
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="ThemeOverlay.ViewResources.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">?attr/colorSurfaceContainerHigh</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.ViewResources.Dialog</item>
+        <item name="alertDialogStyle">@style/Widget.ViewResources.Dialog</item>
+        <!-- 331dp content and 24dp transparent background insets on each side. -->
+        <item name="windowFixedWidthMajor">379dp</item>
+        <item name="windowFixedWidthMinor">379dp</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.ViewResources.Dialog" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
 </resources>
